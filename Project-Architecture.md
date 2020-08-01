@@ -12,7 +12,7 @@ The Frontend block is realized in VueJS, Javascript, Bootstrap, CSS, HTML. The G
 The broker block offers REST APIs able to sort requests from users to the requested service using AMQP (RabbitAMPQ). AMQP producer uses a direct type exchange to route messages that contain user's data useful to the requested services, inserted by a form in the Frontend.
 
 ## Homel_i
-This block receives the user's data by AMQP from Homeless server. It generates a pdf using data obtained from the user, then the file created is sent by email to the user who made the request.
+This block receives the user's data by AMQP from Homeless server. It generates a pdf using data obtained from the user, then the file created is sent by email to the user who made the request. The pdf template is created using an intermediate markdown file: this is generated in the phase of startup starting from .docx files in the models' folder. 
 
 
 
