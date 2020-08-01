@@ -1,4 +1,3 @@
-# PROJECT ARCHITECTURE
 The system structure is divided into three parts:
 
 1. **Frontend**: This block of the architecture allows users to interact with the whole application's services, it contains GUI.
