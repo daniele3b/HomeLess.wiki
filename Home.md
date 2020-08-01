@@ -3,7 +3,7 @@ Homeless is a project born to help people in difficulty with their renters. The 
 
 # API
 Down below are available the API docs:  
-[API references](https://github.com/daniele3b/HomeLess/wiki/_new)
+[API references](https://github.com/daniele3b/HomeLess/wiki/APIs-References)
 
 # PROJECT ARCHITECTURE
 The system structure is divided into three parts:
