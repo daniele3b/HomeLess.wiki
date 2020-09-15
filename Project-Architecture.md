@@ -16,13 +16,13 @@ This block receives the user's data by AMQP from Homeless server. It generates a
 Frontend block and Homeless block both interact with a database, in particular with MongoDB.
 It contains documents that represent nodes of the Q&A decision tree, and each document is made of:
 
-* previousQuestion
-* templateId
-* question_id
-* text
-* language
-* nextQuestions
-* pathPreviewPdf
+* previousQuestion: it represents the reference to the father node.
+* templateId: it represents the identification code of the document that has to be generated.
+* question_id: it represents the identification code of the question.
+* text: it represents the text of the question.
+* language: it represents the language of the question.
+* nextQuestions: it represents references to children nodes. 
+* pathPreviewPdf: it represents the path to show the document preview that will be generated.
 
 
 
