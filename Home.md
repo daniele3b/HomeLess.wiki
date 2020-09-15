@@ -17,6 +17,7 @@ More information can be found: [Project architecture](https://github.com/daniele
 # EXTERNAL DEPENDENCIES 
 * [Pandoc](https://pandoc.org/)
 * [Rabbitmq](https://www.rabbitmq.com/)
+* [MongoDB](https://www.mongodb.com/)
 
 
 
